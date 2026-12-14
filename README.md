@@ -2,7 +2,7 @@
 
 Outil HTML autonome (une seule page, aucune dépendance serveur) pour jouer et suivre une partie avec le système de **cartes de missions** de [One Page Rules](https://www.onepagerules.com/) — **Grimdark Future** et **Age of Fantasy**.
 
-👉 [Utiliser l'outil](https://lartdeschimeres.github.io/opr-cartes-missions/) *(lien actif une fois GitHub Pages activé, voir plus bas)*
+👉 [Utiliser l'outil] : https://lartdeschimeres.github.io/cartes-missions-opr/
 
 ## Fonctionnalités
 
@@ -24,13 +24,13 @@ Outil HTML autonome (une seule page, aucune dépendance serveur) pour jouer et s
 Deux options :
 
 1. **En local** : télécharger `index.html` et l'ouvrir dans un navigateur.
-2. **Hébergé** : activer GitHub Pages sur ce dépôt (`Settings → Pages → Branch: main → /root`) — l'outil sera alors accessible à l'URL indiquée en haut de ce fichier.
+2. **Hébergé** : (https://lartdeschimeres.github.io/cartes-missions-opr/)
 
 ## Origine des textes
 
 Les textes des missions et les règles des modes de jeu proviennent des PDF officiels **« Cartes de missions »** publiés gratuitement par One Page Rules (auteur : Gaetano Ferrara) :
 
-Version intégrée : **v3.6.0** pour Grimdark Future et Age of Fantasy. Les textes inchangés depuis la v3.5.1 reprennent la traduction française officielle ; les textes modifiés en v3.6.0 (cartes 61 et 63) ont été traduits depuis l'anglais.
+Version intégrée : **v3.6.1** pour Grimdark Future et Age of Fantasy. Les textes inchangés depuis la v3.5.1 reprennent la traduction française officielle ; les textes modifiés en v3.6.1 (cartes 61 et 63) ont été traduits depuis l'anglais.
 
 
 Ce projet est un outil non officiel, créé par un fan, pour un usage personnel de suivi de partie. Il n'est pas affilié à One Page Rules. Les textes des missions restent la propriété de leurs auteurs — merci de vérifier la politique de contenu communautaire d'OPR avant toute redistribution commerciale.
